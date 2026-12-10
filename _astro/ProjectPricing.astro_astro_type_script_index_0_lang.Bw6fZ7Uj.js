@@ -1,0 +1,1 @@
+import{i as e,o as r}from"./buy-form.BVOlk6Cv.js";e();document.querySelectorAll("[data-buy]").forEach(a=>{a.addEventListener("click",()=>{r({programName:a.dataset.program??"",totalPrice:a.dataset.price??"",features:a.dataset.version??""})})});
